@@ -1,0 +1,2698 @@
+{
+  "log": {
+    "version": "1.2",
+    "creator": {
+      "name": "WebInspector",
+      "version": "537.36"
+    },
+    "pages": [],
+    "entries": [
+      {
+        "_connectionId": "2601",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [],
+            "parent": {
+              "description": "Image",
+              "callFrames": [
+                {
+                  "functionName": "sendEventWithTarget",
+                  "scriptId": "9",
+                  "url": "https://js.rbxcdn.com/6f8bcfd33c17e884e38a8dcb89b5da42.js",
+                  "lineNumber": 134,
+                  "columnNumber": 130
+                },
+                {
+                  "functionName": "sendEvent",
+                  "scriptId": "9",
+                  "url": "https://js.rbxcdn.com/6f8bcfd33c17e884e38a8dcb89b5da42.js",
+                  "lineNumber": 136,
+                  "columnNumber": 66
+                },
+                {
+                  "functionName": "streamEvent",
+                  "scriptId": "9",
+                  "url": "https://js.rbxcdn.com/6f8bcfd33c17e884e38a8dcb89b5da42.js",
+                  "lineNumber": 158,
+                  "columnNumber": 19
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "9",
+                  "url": "https://js.rbxcdn.com/6f8bcfd33c17e884e38a8dcb89b5da42.js",
+                  "lineNumber": 158,
+                  "columnNumber": 307
+                },
+                {
+                  "functionName": "r",
+                  "scriptId": "43",
+                  "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                  "lineNumber": 0,
+                  "columnNumber": 82885
+                }
+              ]
+            }
+          }
+        },
+        "_priority": "Low",
+        "_resourceType": "image",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "GET",
+          "url": "https://ecsv2.roblox.com/www/e.png?evt=pageHeartbeat&ctx=heartbeat2&url=https%3A%2F%2Fwww.roblox.com%2Fhome&lt=2025-09-10T10%3A48%3A43.939Z&gid=-1817047382&sid=f1259094-cf05-4759-ac1a-cf20cebfb97b",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "ecsv2.roblox.com"
+            },
+            {
+              "name": ":method",
+              "value": "GET"
+            },
+            {
+              "name": ":path",
+              "value": "/www/e.png?evt=pageHeartbeat&ctx=heartbeat2&url=https%3A%2F%2Fwww.roblox.com%2Fhome&lt=2025-09-10T10%3A48%3A43.939Z&gid=-1817047382&sid=f1259094-cf05-4759-ac1a-cf20cebfb97b"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "vi,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6"
+            },
+            {
+              "name": "priority",
+              "value": "i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.roblox.com/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "image"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "no-cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "same-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "evt",
+              "value": "pageHeartbeat"
+            },
+            {
+              "name": "ctx",
+              "value": "heartbeat2"
+            },
+            {
+              "name": "url",
+              "value": "https%3A%2F%2Fwww.roblox.com%2Fhome"
+            },
+            {
+              "name": "lt",
+              "value": "2025-09-10T10%3A48%3A43.939Z"
+            },
+            {
+              "name": "gid",
+              "value": "-1817047382"
+            },
+            {
+              "name": "sid",
+              "value": "f1259094-cf05-4759-ac1a-cf20cebfb97b"
+            }
+          ],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": "content-length",
+              "value": "68"
+            },
+            {
+              "name": "content-type",
+              "value": "image/png"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 10 Sep 2025 10:48:46 GMT"
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}"
+            },
+            {
+              "name": "server",
+              "value": "public-gateway"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=3600"
+            },
+            {
+              "name": "vary",
+              "value": "Origin"
+            },
+            {
+              "name": "x-envoy-upstream-service-time",
+              "value": "198"
+            },
+            {
+              "name": "x-ingress-proxy",
+              "value": "true"
+            },
+            {
+              "name": "x-ratelimit-limit",
+              "value": "1500, 1500;w=60, 1500;w=60"
+            },
+            {
+              "name": "x-ratelimit-remaining",
+              "value": "1479"
+            },
+            {
+              "name": "x-ratelimit-reset",
+              "value": "14"
+            },
+            {
+              "name": "x-roblox-edge",
+              "value": "c118"
+            },
+            {
+              "name": "x-terms-message",
+              "value": "Terms apply https://rblx.co/TOU."
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 68,
+            "mimeType": "image/png",
+            "text": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVQYV2NgYAAAAAMAAWgmWQ0AAAAASUVORK5CYII=",
+            "encoding": "base64"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 602,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "128.116.54.3",
+        "startedDateTime": "2025-09-10T10:48:43.940Z",
+        "time": 248.15499999385793,
+        "timings": {
+          "blocked": 2.5120000038724393,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.258,
+          "wait": 244.59900000038277,
+          "receive": 0.7859999896027148,
+          "_blocked_queueing": 1.2580000038724393,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "3891",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 106439
+              },
+              {
+                "functionName": "apply",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 92390
+              },
+              {
+                "functionName": "",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 6872
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 5334
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 9797
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "u.request",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 8498
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 11735
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 10,
+                  "columnNumber": 395439
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "lC",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395411
+                  },
+                  {
+                    "functionName": "lj",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395540
+                  },
+                  {
+                    "functionName": "l.createRequestProcessor.getFailureCooldown",
+                    "scriptId": "48",
+                    "url": "https://js.rbxcdn.com/59a23f80f1995a0d7ac7c915ea1689a9acfae7b7946bd56263213d82eaf17777.js",
+                    "lineNumber": 4,
+                    "columnNumber": 5805
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405230
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 403879
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405935
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://thumbnails.roblox.com/v1/measurements",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "thumbnails.roblox.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/measurements"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "vi,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6"
+            },
+            {
+              "name": "content-length",
+              "value": "11458"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json;charset=UTF-8"
+            },
+            {
+              "name": "origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.roblox.com/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "same-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+            },
+            {
+              "name": "x-bound-auth-token",
+              "value": "v1|qch9RoqpoSVbg06sVkhZgtnOzFBWm7KmJEvIoBVVqqY=|1757501323|hUQO/Hn+1yZohTpyonEACGXfBdvhMcmnVJGdMdpErSTvcB/KRcc05VdysWlVxyOY9AeT21qSFNmxvcSbgxvkuQ==|rOkxbfnEErE5oG7XeIpLLn+qAWr0+s3VWJa+LKzDBlWfAFJ2uKIhMqpBfR+4sIjUcLjlZrqbIIOH9GlQrG4mfw=="
+            },
+            {
+              "name": "x-csrf-token",
+              "value": "gDJELfqtGDpr"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 11458,
+          "postData": {
+            "mimeType": "application/json;charset=UTF-8",
+            "text": "[{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"934\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"935\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"936\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"936\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"936\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"937\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"936\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"936\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"948\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"948\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"947\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"947\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"948\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"948\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"948\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"947\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"948\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"948\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"950\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"950\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"950\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"950\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"949\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"950\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"951\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"950\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1109\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1118\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1131\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1129\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"973\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1177\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1176\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1176\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1177\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1164\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1164\\\"}\"}]"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "name": "access-control-allow-origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "cache-control",
+              "value": "no-cache"
+            },
+            {
+              "name": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 10 Sep 2025 10:48:46 GMT"
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}"
+            },
+            {
+              "name": "roblox-machine-id",
+              "value": "2904267f-d59f-c8e2-bbcb-d2ad2ac14714"
+            },
+            {
+              "name": "server",
+              "value": "public-gateway"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=3600"
+            },
+            {
+              "name": "vary",
+              "value": "Accept-Encoding,Origin"
+            },
+            {
+              "name": "x-envoy-upstream-service-time",
+              "value": "208"
+            },
+            {
+              "name": "x-frame-options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "x-ingress-proxy",
+              "value": "true"
+            },
+            {
+              "name": "x-ratelimit-limit",
+              "value": "10000, 10000;w=60"
+            },
+            {
+              "name": "x-ratelimit-remaining",
+              "value": "9998"
+            },
+            {
+              "name": "x-ratelimit-reset",
+              "value": "14"
+            },
+            {
+              "name": "x-roblox-edge",
+              "value": "c090"
+            },
+            {
+              "name": "x-terms-message",
+              "value": "Terms apply https://rblx.co/TOU."
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 16,
+            "mimeType": "application/json",
+            "text": "{\"Message\":\"Ok\"}"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 776,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "128.116.50.3",
+        "startedDateTime": "2025-09-10T10:48:43.998Z",
+        "time": 271.7280000069877,
+        "timings": {
+          "blocked": 1.9120000121844933,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.384,
+          "wait": 268.9179999954188,
+          "receive": 0.5139999993843958,
+          "_blocked_queueing": 1.4330000121844932,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "3891",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 106439
+              },
+              {
+                "functionName": "apply",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 92390
+              },
+              {
+                "functionName": "",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 6872
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 5334
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 9797
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "u.request",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 8498
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 11735
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 10,
+                  "columnNumber": 395439
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "lC",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395411
+                  },
+                  {
+                    "functionName": "lj",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395540
+                  },
+                  {
+                    "functionName": "l.createRequestProcessor.getFailureCooldown",
+                    "scriptId": "48",
+                    "url": "https://js.rbxcdn.com/59a23f80f1995a0d7ac7c915ea1689a9acfae7b7946bd56263213d82eaf17777.js",
+                    "lineNumber": 4,
+                    "columnNumber": 5805
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405230
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 403879
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405935
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405248
+                    },
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 403879
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405935
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://thumbnails.roblox.com/v1/measurements",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "thumbnails.roblox.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/measurements"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "vi,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6"
+            },
+            {
+              "name": "content-length",
+              "value": "11389"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json;charset=UTF-8"
+            },
+            {
+              "name": "origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.roblox.com/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "same-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+            },
+            {
+              "name": "x-bound-auth-token",
+              "value": "v1|rND3bvyn+Te0kSinLtEIgUo06pRTjsv9c+S4JqNfDOI=|1757501324|27EyGxzFdugAPg/ISXQOGh9u/ogIDR3KlnlrtSTO7heoIFCEPxNda+xl4pTcDpz+xvCw0JVm52Ukg+SsbhTynA==|OvlhUTOZFdOzJlTxLPC38U70HoT0gjqwBvhiBaQtDdUpjS3aWBA2AvLl+ICwLp5566K6a1m6o/Wr7bMFcH+U9w=="
+            },
+            {
+              "name": "x-csrf-token",
+              "value": "gDJELfqtGDpr"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 11389,
+          "postData": {
+            "mimeType": "application/json;charset=UTF-8",
+            "text": "[{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1166\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1169\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1168\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1166\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1168\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1167\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1003\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1002\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1003\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1002\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"999\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1015\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1015\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1015\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1020\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1030\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1030\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1031\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1214\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1213\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1213\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1213\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1218\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1230\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1231\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1230\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1232\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1231\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1232\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1250\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1250\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1249\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1242\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1241\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\",\\\"Value\\\":\\\"1241\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameIcon_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1149\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1150\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1149\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1149\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1150\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1150\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1150\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1150\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1164\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1165\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1164\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1165\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1165\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1165\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1164\\\"}\"}]"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "name": "access-control-allow-origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "cache-control",
+              "value": "no-cache"
+            },
+            {
+              "name": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 10 Sep 2025 10:48:45 GMT"
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}"
+            },
+            {
+              "name": "roblox-machine-id",
+              "value": "dcd2e696-23f6-49a8-f923-c4f32bde4ad3"
+            },
+            {
+              "name": "server",
+              "value": "public-gateway"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=3600"
+            },
+            {
+              "name": "vary",
+              "value": "Accept-Encoding,Origin"
+            },
+            {
+              "name": "x-envoy-upstream-service-time",
+              "value": "205"
+            },
+            {
+              "name": "x-frame-options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "x-ingress-proxy",
+              "value": "true"
+            },
+            {
+              "name": "x-ratelimit-limit",
+              "value": "10000, 10000;w=60"
+            },
+            {
+              "name": "x-ratelimit-remaining",
+              "value": "9997"
+            },
+            {
+              "name": "x-ratelimit-reset",
+              "value": "14"
+            },
+            {
+              "name": "x-roblox-edge",
+              "value": "c090"
+            },
+            {
+              "name": "x-terms-message",
+              "value": "Terms apply https://rblx.co/TOU."
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 16,
+            "mimeType": "application/json",
+            "text": "{\"Message\":\"Ok\"}"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 776,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "128.116.50.3",
+        "startedDateTime": "2025-09-10T10:48:44.275Z",
+        "time": 268.17599999776576,
+        "timings": {
+          "blocked": 2.3750000029131773,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.30199999999999994,
+          "wait": 264.80300000661424,
+          "receive": 0.6959999882383272,
+          "_blocked_queueing": 1.728000002913177,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "3891",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 106439
+              },
+              {
+                "functionName": "apply",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 92390
+              },
+              {
+                "functionName": "",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 6872
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 5334
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 9797
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "u.request",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 8498
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 11735
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 10,
+                  "columnNumber": 395439
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "lC",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395411
+                  },
+                  {
+                    "functionName": "lj",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395540
+                  },
+                  {
+                    "functionName": "l.createRequestProcessor.getFailureCooldown",
+                    "scriptId": "48",
+                    "url": "https://js.rbxcdn.com/59a23f80f1995a0d7ac7c915ea1689a9acfae7b7946bd56263213d82eaf17777.js",
+                    "lineNumber": 4,
+                    "columnNumber": 5805
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405230
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 403879
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405935
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405248
+                    },
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 403879
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405935
+                    }
+                  ],
+                  "parent": {
+                    "description": "Promise.then",
+                    "callFrames": [
+                      {
+                        "functionName": "value",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 405248
+                      },
+                      {
+                        "functionName": "value",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 403879
+                      },
+                      {
+                        "functionName": "",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 405935
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://thumbnails.roblox.com/v1/measurements",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "thumbnails.roblox.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/measurements"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "vi,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6"
+            },
+            {
+              "name": "content-length",
+              "value": "11397"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json;charset=UTF-8"
+            },
+            {
+              "name": "origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.roblox.com/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "same-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+            },
+            {
+              "name": "x-bound-auth-token",
+              "value": "v1|SPTlgEGl8NCKWyPspvhS1IAW7Ze41pcfQRuViOFNFCg=|1757501324|e9OcPxjhnuFmR3wLFyYXzFV6uKHY+R1uvr55Vtbbh/3nfJNgO9C2IkKnOBJES4y6jnIhN+CJBidzBdZJpMjMiQ==|ogcy6ZbPG3k3zhOgx1UwVWOa09qhRxn1ZcEO+dw5K2ekDURyFs3Pmxm9NSqq2qo24gx9gI8AAIhOoM9x8umlnA=="
+            },
+            {
+              "name": "x-csrf-token",
+              "value": "gDJELfqtGDpr"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 11397,
+          "postData": {
+            "mimeType": "application/json;charset=UTF-8",
+            "text": "[{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1179\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1180\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1180\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1181\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1180\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1195\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1195\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1195\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1195\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1195\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1208\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1207\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1208\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1209\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1224\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1224\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1225\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1224\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1225\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1237\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1238\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1238\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1237\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1238\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1249\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1249\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1249\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1260\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1260\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1261\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1260\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1260\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1261\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1261\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1273\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1276\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1275\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1276\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1277\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1277\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1290\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1290\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1291\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1291\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1304\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1305\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1305\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1304\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1305\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1310\\\"}\"}]"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "name": "access-control-allow-origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "cache-control",
+              "value": "no-cache"
+            },
+            {
+              "name": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 10 Sep 2025 10:48:46 GMT"
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}"
+            },
+            {
+              "name": "roblox-machine-id",
+              "value": "71314ec8-d9b6-c186-b900-13e42860c362"
+            },
+            {
+              "name": "server",
+              "value": "public-gateway"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=3600"
+            },
+            {
+              "name": "vary",
+              "value": "Accept-Encoding,Origin"
+            },
+            {
+              "name": "x-envoy-upstream-service-time",
+              "value": "209"
+            },
+            {
+              "name": "x-frame-options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "x-ingress-proxy",
+              "value": "true"
+            },
+            {
+              "name": "x-ratelimit-limit",
+              "value": "10000, 10000;w=60"
+            },
+            {
+              "name": "x-ratelimit-remaining",
+              "value": "9996"
+            },
+            {
+              "name": "x-ratelimit-reset",
+              "value": "13"
+            },
+            {
+              "name": "x-roblox-edge",
+              "value": "c090"
+            },
+            {
+              "name": "x-terms-message",
+              "value": "Terms apply https://rblx.co/TOU."
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 16,
+            "mimeType": "application/json",
+            "text": "{\"Message\":\"Ok\"}"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 776,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "128.116.50.3",
+        "startedDateTime": "2025-09-10T10:48:44.547Z",
+        "time": 272.0990000088932,
+        "timings": {
+          "blocked": 1.6690000089248642,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.46199999999999997,
+          "wait": 269.17300000004286,
+          "receive": 0.7949999999254942,
+          "_blocked_queueing": 1.0580000089248642,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "3891",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 106439
+              },
+              {
+                "functionName": "apply",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 92390
+              },
+              {
+                "functionName": "",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 6872
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 5334
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 9797
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "u.request",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 8498
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 11735
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 10,
+                  "columnNumber": 395439
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "lC",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395411
+                  },
+                  {
+                    "functionName": "lj",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395540
+                  },
+                  {
+                    "functionName": "l.createRequestProcessor.getFailureCooldown",
+                    "scriptId": "48",
+                    "url": "https://js.rbxcdn.com/59a23f80f1995a0d7ac7c915ea1689a9acfae7b7946bd56263213d82eaf17777.js",
+                    "lineNumber": 4,
+                    "columnNumber": 5805
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405230
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 403879
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405935
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405248
+                    },
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 403879
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405935
+                    }
+                  ],
+                  "parent": {
+                    "description": "Promise.then",
+                    "callFrames": [
+                      {
+                        "functionName": "value",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 405248
+                      },
+                      {
+                        "functionName": "value",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 403879
+                      },
+                      {
+                        "functionName": "",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 405935
+                      }
+                    ],
+                    "parent": {
+                      "description": "Promise.then",
+                      "callFrames": [
+                        {
+                          "functionName": "value",
+                          "scriptId": "36",
+                          "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                          "lineNumber": 10,
+                          "columnNumber": 405248
+                        },
+                        {
+                          "functionName": "value",
+                          "scriptId": "36",
+                          "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                          "lineNumber": 10,
+                          "columnNumber": 403879
+                        },
+                        {
+                          "functionName": "",
+                          "scriptId": "36",
+                          "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                          "lineNumber": 10,
+                          "columnNumber": 405935
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://thumbnails.roblox.com/v1/measurements",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "thumbnails.roblox.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/measurements"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "vi,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6"
+            },
+            {
+              "name": "content-length",
+              "value": "11365"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json;charset=UTF-8"
+            },
+            {
+              "name": "origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.roblox.com/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "same-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+            },
+            {
+              "name": "x-bound-auth-token",
+              "value": "v1|pUsioElnECUqsnAMwR5Zopf+K7ykK+NcFpOGC+pUryo=|1757501324|or4ToY7nXjUj/RS5PipTGeTbTH91tsei8aY6gBI+zM//GMyA9xPEmA1FUuADPxve+9SZ/eJ6cAaNKrac5hbouQ==|nrdkeAB7zOZS9ZPXro8A5EwsNBIrRg1d+2L8G9/oflXmNpzeTI+uFQ6dPlSXAEA5HP/Jsg99mKb5II3i3qqWZw=="
+            },
+            {
+              "name": "x-csrf-token",
+              "value": "gDJELfqtGDpr"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 11365,
+          "postData": {
+            "mimeType": "application/json;charset=UTF-8",
+            "text": "[{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1325\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1324\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1322\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1322\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1336\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1337\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1356\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1356\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1357\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1350\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1351\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1348\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1349\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1346\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1357\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1350\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1370\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1371\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1385\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1383\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1385\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1385\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1400\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1401\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1401\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1400\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1401\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1404\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1414\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1414\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1414\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1423\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1423\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1421\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1414\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1426\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1425\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1428\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1428\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1429\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1429\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1428\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1429\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1441\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1442\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1442\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1441\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1453\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1457\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1472\\\"}\"}]"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "name": "access-control-allow-origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "cache-control",
+              "value": "no-cache"
+            },
+            {
+              "name": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 10 Sep 2025 10:48:46 GMT"
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}"
+            },
+            {
+              "name": "roblox-machine-id",
+              "value": "8c1fa413-f41d-bc76-8dd8-3e52928b3769"
+            },
+            {
+              "name": "server",
+              "value": "public-gateway"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=3600"
+            },
+            {
+              "name": "vary",
+              "value": "Accept-Encoding,Origin"
+            },
+            {
+              "name": "x-envoy-upstream-service-time",
+              "value": "210"
+            },
+            {
+              "name": "x-frame-options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "x-ingress-proxy",
+              "value": "true"
+            },
+            {
+              "name": "x-ratelimit-limit",
+              "value": "10000, 10000;w=60"
+            },
+            {
+              "name": "x-ratelimit-remaining",
+              "value": "9995"
+            },
+            {
+              "name": "x-ratelimit-reset",
+              "value": "13"
+            },
+            {
+              "name": "x-roblox-edge",
+              "value": "c090"
+            },
+            {
+              "name": "x-terms-message",
+              "value": "Terms apply https://rblx.co/TOU."
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 16,
+            "mimeType": "application/json",
+            "text": "{\"Message\":\"Ok\"}"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 776,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "128.116.50.3",
+        "startedDateTime": "2025-09-10T10:48:44.824Z",
+        "time": 368.90000000130385,
+        "timings": {
+          "blocked": 2.0970000037364662,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.243,
+          "wait": 365.95399999614153,
+          "receive": 0.6060000014258549,
+          "_blocked_queueing": 1.5370000037364662,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "3891",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 106439
+              },
+              {
+                "functionName": "apply",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 92390
+              },
+              {
+                "functionName": "",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 6872
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 5334
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 9797
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "u.request",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 8498
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 11735
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 10,
+                  "columnNumber": 395439
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "lC",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395411
+                  },
+                  {
+                    "functionName": "lj",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395540
+                  },
+                  {
+                    "functionName": "l.createRequestProcessor.getFailureCooldown",
+                    "scriptId": "48",
+                    "url": "https://js.rbxcdn.com/59a23f80f1995a0d7ac7c915ea1689a9acfae7b7946bd56263213d82eaf17777.js",
+                    "lineNumber": 4,
+                    "columnNumber": 5805
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405230
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 403879
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405935
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405248
+                    },
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 403879
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405935
+                    }
+                  ],
+                  "parent": {
+                    "description": "Promise.then",
+                    "callFrames": [
+                      {
+                        "functionName": "value",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 405248
+                      },
+                      {
+                        "functionName": "value",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 403879
+                      },
+                      {
+                        "functionName": "",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 405935
+                      }
+                    ],
+                    "parent": {
+                      "description": "Promise.then",
+                      "callFrames": [
+                        {
+                          "functionName": "value",
+                          "scriptId": "36",
+                          "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                          "lineNumber": 10,
+                          "columnNumber": 405248
+                        },
+                        {
+                          "functionName": "value",
+                          "scriptId": "36",
+                          "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                          "lineNumber": 10,
+                          "columnNumber": 403879
+                        },
+                        {
+                          "functionName": "",
+                          "scriptId": "36",
+                          "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                          "lineNumber": 10,
+                          "columnNumber": 405935
+                        }
+                      ],
+                      "parent": {
+                        "description": "Promise.then",
+                        "callFrames": [
+                          {
+                            "functionName": "value",
+                            "scriptId": "36",
+                            "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                            "lineNumber": 10,
+                            "columnNumber": 405248
+                          },
+                          {
+                            "functionName": "value",
+                            "scriptId": "36",
+                            "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                            "lineNumber": 10,
+                            "columnNumber": 403879
+                          },
+                          {
+                            "functionName": "",
+                            "scriptId": "36",
+                            "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                            "lineNumber": 10,
+                            "columnNumber": 405935
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://thumbnails.roblox.com/v1/measurements",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "thumbnails.roblox.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/measurements"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "vi,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6"
+            },
+            {
+              "name": "content-length",
+              "value": "11365"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json;charset=UTF-8"
+            },
+            {
+              "name": "origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.roblox.com/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "same-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+            },
+            {
+              "name": "x-bound-auth-token",
+              "value": "v1|SzmCZlSivAxpKq4rFjkV/hwC2oCX0oeA83A3eQIo2zE=|1757501325|GNxb1tV3RxUu98oTIt4c5PD/opeTMHro70TqTUmKWOwGS2AZ/H5X1u/mha7HZlvCypWNEGvD8Qv2sJbbFlZjKA==|5nu8DT2ujBt65YHdnTl9rULP/0ErtlOECRrhsA8z6pimwck6OXUwOxkVok2gitWKl0yVezAwsA9CFrPJ96UMWg=="
+            },
+            {
+              "name": "x-csrf-token",
+              "value": "gDJELfqtGDpr"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 11365,
+          "postData": {
+            "mimeType": "application/json;charset=UTF-8",
+            "text": "[{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1485\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1486\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1485\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1475\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1476\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1476\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1494\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1502\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1501\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1501\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1502\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1502\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1518\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1517\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1517\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1518\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1537\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1550\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1536\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1537\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1537\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1537\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1553\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1553\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1553\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1554\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1555\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1571\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1571\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1571\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1584\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1584\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1585\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1584\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1585\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1584\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1583\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1584\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1584\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1595\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1617\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1597\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1598\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1597\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1606\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1607\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1607\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1606\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1610\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1612\\\"}\"}]"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "name": "access-control-allow-origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "cache-control",
+              "value": "no-cache"
+            },
+            {
+              "name": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 10 Sep 2025 10:48:47 GMT"
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}"
+            },
+            {
+              "name": "roblox-machine-id",
+              "value": "0153ffb5-5332-5d6e-43ca-bca08cf65efc"
+            },
+            {
+              "name": "server",
+              "value": "public-gateway"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=3600"
+            },
+            {
+              "name": "vary",
+              "value": "Accept-Encoding,Origin"
+            },
+            {
+              "name": "x-envoy-upstream-service-time",
+              "value": "375"
+            },
+            {
+              "name": "x-frame-options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "x-ingress-proxy",
+              "value": "true"
+            },
+            {
+              "name": "x-ratelimit-limit",
+              "value": "10000, 10000;w=60"
+            },
+            {
+              "name": "x-ratelimit-remaining",
+              "value": "9994"
+            },
+            {
+              "name": "x-ratelimit-reset",
+              "value": "13"
+            },
+            {
+              "name": "x-roblox-edge",
+              "value": "c090"
+            },
+            {
+              "name": "x-terms-message",
+              "value": "Terms apply https://rblx.co/TOU."
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 16,
+            "mimeType": "application/json",
+            "text": "{\"Message\":\"Ok\"}"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 776,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "128.116.50.3",
+        "startedDateTime": "2025-09-10T10:48:45.199Z",
+        "time": 439.75599999248516,
+        "timings": {
+          "blocked": 2.0979999873097985,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.2869999999999999,
+          "wait": 436.54900000338534,
+          "receive": 0.822000001790002,
+          "_blocked_queueing": 1.4239999873097986,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      },
+      {
+        "_connectionId": "3891",
+        "_initiator": {
+          "type": "script",
+          "stack": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 106439
+              },
+              {
+                "functionName": "apply",
+                "scriptId": "43",
+                "url": "https://js.rbxcdn.com/2c21e9e061930ad208faef91747c11dc3ceb3115fa75b9e9a0f5b037409cde72.js",
+                "lineNumber": 0,
+                "columnNumber": 92390
+              },
+              {
+                "functionName": "",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 6872
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 5334
+              },
+              {
+                "functionName": "e.exports",
+                "scriptId": "36",
+                "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                "lineNumber": 5,
+                "columnNumber": 9797
+              }
+            ],
+            "parent": {
+              "description": "Promise.then",
+              "callFrames": [
+                {
+                  "functionName": "u.request",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 8498
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 5,
+                  "columnNumber": 11735
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "36",
+                  "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                  "lineNumber": 10,
+                  "columnNumber": 395439
+                }
+              ],
+              "parent": {
+                "description": "Promise.then",
+                "callFrames": [
+                  {
+                    "functionName": "lC",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395411
+                  },
+                  {
+                    "functionName": "lj",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 395540
+                  },
+                  {
+                    "functionName": "l.createRequestProcessor.getFailureCooldown",
+                    "scriptId": "48",
+                    "url": "https://js.rbxcdn.com/59a23f80f1995a0d7ac7c915ea1689a9acfae7b7946bd56263213d82eaf17777.js",
+                    "lineNumber": 4,
+                    "columnNumber": 5805
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405230
+                  },
+                  {
+                    "functionName": "value",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 403879
+                  },
+                  {
+                    "functionName": "",
+                    "scriptId": "36",
+                    "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                    "lineNumber": 10,
+                    "columnNumber": 405935
+                  }
+                ],
+                "parent": {
+                  "description": "Promise.then",
+                  "callFrames": [
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405248
+                    },
+                    {
+                      "functionName": "value",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 403879
+                    },
+                    {
+                      "functionName": "",
+                      "scriptId": "36",
+                      "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                      "lineNumber": 10,
+                      "columnNumber": 405935
+                    }
+                  ],
+                  "parent": {
+                    "description": "Promise.then",
+                    "callFrames": [
+                      {
+                        "functionName": "value",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 405248
+                      },
+                      {
+                        "functionName": "value",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 403879
+                      },
+                      {
+                        "functionName": "",
+                        "scriptId": "36",
+                        "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                        "lineNumber": 10,
+                        "columnNumber": 405935
+                      }
+                    ],
+                    "parent": {
+                      "description": "Promise.then",
+                      "callFrames": [
+                        {
+                          "functionName": "value",
+                          "scriptId": "36",
+                          "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                          "lineNumber": 10,
+                          "columnNumber": 405248
+                        },
+                        {
+                          "functionName": "value",
+                          "scriptId": "36",
+                          "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                          "lineNumber": 10,
+                          "columnNumber": 403879
+                        },
+                        {
+                          "functionName": "",
+                          "scriptId": "36",
+                          "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                          "lineNumber": 10,
+                          "columnNumber": 405935
+                        }
+                      ],
+                      "parent": {
+                        "description": "Promise.then",
+                        "callFrames": [
+                          {
+                            "functionName": "value",
+                            "scriptId": "36",
+                            "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                            "lineNumber": 10,
+                            "columnNumber": 405248
+                          },
+                          {
+                            "functionName": "value",
+                            "scriptId": "36",
+                            "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                            "lineNumber": 10,
+                            "columnNumber": 403879
+                          },
+                          {
+                            "functionName": "",
+                            "scriptId": "36",
+                            "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                            "lineNumber": 10,
+                            "columnNumber": 405935
+                          }
+                        ],
+                        "parent": {
+                          "description": "Promise.then",
+                          "callFrames": [
+                            {
+                              "functionName": "value",
+                              "scriptId": "36",
+                              "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                              "lineNumber": 10,
+                              "columnNumber": 405248
+                            },
+                            {
+                              "functionName": "value",
+                              "scriptId": "36",
+                              "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                              "lineNumber": 10,
+                              "columnNumber": 403879
+                            },
+                            {
+                              "functionName": "",
+                              "scriptId": "36",
+                              "url": "https://js.rbxcdn.com/ea1ff803235ec6a2d53615ad5c37fba448f4d42e45474e4feca4f6ee61b92946.js",
+                              "lineNumber": 10,
+                              "columnNumber": 405935
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "_priority": "High",
+        "_resourceType": "xhr",
+        "cache": {},
+        "connection": "443",
+        "request": {
+          "method": "POST",
+          "url": "https://thumbnails.roblox.com/v1/measurements",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": ":authority",
+              "value": "thumbnails.roblox.com"
+            },
+            {
+              "name": ":method",
+              "value": "POST"
+            },
+            {
+              "name": ":path",
+              "value": "/v1/measurements"
+            },
+            {
+              "name": ":scheme",
+              "value": "https"
+            },
+            {
+              "name": "accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "accept-encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "accept-language",
+              "value": "vi,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6"
+            },
+            {
+              "name": "content-length",
+              "value": "1420"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json;charset=UTF-8"
+            },
+            {
+              "name": "origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "priority",
+              "value": "u=1, i"
+            },
+            {
+              "name": "referer",
+              "value": "https://www.roblox.com/"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            },
+            {
+              "name": "sec-fetch-dest",
+              "value": "empty"
+            },
+            {
+              "name": "sec-fetch-mode",
+              "value": "cors"
+            },
+            {
+              "name": "sec-fetch-site",
+              "value": "same-site"
+            },
+            {
+              "name": "user-agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+            },
+            {
+              "name": "x-bound-auth-token",
+              "value": "v1|Du/vyWngwMn4tC3m9g266gFTpwotOhH7h3I1T7wRpjA=|1757501325|l9NrrHLbnFQ/DTneSMOFnSItqMTGOzXEZb1EvcCS0y8CCo9NJHcMJ0pHfGRvtIW/0S3u+Ynxr6UMffawSNeCkw==|ZoaTImeVKMcvDQRabpLC6A9FS1YHks+Dpog9gyywERwmUIqeQ56fCDW5uIOjUsH7zp6QLSlMgMxrSz18QfnW4w=="
+            },
+            {
+              "name": "x-csrf-token",
+              "value": "gDJELfqtGDpr"
+            }
+          ],
+          "queryString": [],
+          "cookies": [],
+          "headersSize": -1,
+          "bodySize": 1420,
+          "postData": {
+            "mimeType": "application/json;charset=UTF-8",
+            "text": "[{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1636\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"Asset_2d\\\",\\\"Value\\\":\\\"1645\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"Asset_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\",\\\"Value\\\":\\\"1640\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"GameThumbnail_2d\\\"}\"},{\"metricName\":\"ThumbnailStatusCountWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"AvatarHeadshot_2d\\\",\\\"Status\\\":\\\"Completed\\\",\\\"Version\\\":\\\"TN3\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"AvatarHeadshot_2d\\\",\\\"Value\\\":\\\"1311\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"AvatarHeadshot_2d\\\"}\"},{\"metricName\":\"ThumbnailLoadDurationWebapp\",\"jsonData\":\"{\\\"Status\\\":\\\"Success\\\",\\\"ThumbnailType\\\":\\\"AvatarHeadshot_2d\\\",\\\"Value\\\":\\\"1626\\\"}\"},{\"metricName\":\"ThumbnailNoRetrySuccessWebapp\",\"jsonData\":\"{\\\"ThumbnailType\\\":\\\"AvatarHeadshot_2d\\\"}\"}]"
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "",
+          "httpVersion": "http/2.0",
+          "headers": [
+            {
+              "name": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "name": "access-control-allow-origin",
+              "value": "https://www.roblox.com"
+            },
+            {
+              "name": "cache-control",
+              "value": "no-cache"
+            },
+            {
+              "name": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "date",
+              "value": "Wed, 10 Sep 2025 10:48:47 GMT"
+            },
+            {
+              "name": "nel",
+              "value": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+            },
+            {
+              "name": "report-to",
+              "value": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}"
+            },
+            {
+              "name": "roblox-machine-id",
+              "value": "c0b5031e-8cc2-909d-6ff9-0c5c70e8d9cc"
+            },
+            {
+              "name": "server",
+              "value": "public-gateway"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=31536000"
+            },
+            {
+              "name": "strict-transport-security",
+              "value": "max-age=3600"
+            },
+            {
+              "name": "vary",
+              "value": "Accept-Encoding,Origin"
+            },
+            {
+              "name": "x-envoy-upstream-service-time",
+              "value": "205"
+            },
+            {
+              "name": "x-frame-options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "x-ingress-proxy",
+              "value": "true"
+            },
+            {
+              "name": "x-ratelimit-limit",
+              "value": "10000, 10000;w=60"
+            },
+            {
+              "name": "x-ratelimit-remaining",
+              "value": "9993"
+            },
+            {
+              "name": "x-ratelimit-reset",
+              "value": "12"
+            },
+            {
+              "name": "x-roblox-edge",
+              "value": "c090"
+            },
+            {
+              "name": "x-terms-message",
+              "value": "Terms apply https://rblx.co/TOU."
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "size": 16,
+            "mimeType": "application/json",
+            "text": "{\"Message\":\"Ok\"}"
+          },
+          "redirectURL": "",
+          "headersSize": -1,
+          "bodySize": -1,
+          "_transferSize": 776,
+          "_error": null,
+          "_fetchedViaServiceWorker": false
+        },
+        "serverIPAddress": "128.116.50.3",
+        "startedDateTime": "2025-09-10T10:48:45.644Z",
+        "time": 267.26000000780914,
+        "timings": {
+          "blocked": 1.6589999989252537,
+          "dns": -1,
+          "ssl": -1,
+          "connect": -1,
+          "send": 0.245,
+          "wait": 264.696000003729,
+          "receive": 0.6600000051548705,
+          "_blocked_queueing": 0.9209999989252537,
+          "_workerStart": -1,
+          "_workerReady": -1,
+          "_workerFetchStart": -1,
+          "_workerRespondWithSettled": -1
+        }
+      }
+    ]
+  }
+}
